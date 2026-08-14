@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – Audio Bridge</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65;
+    max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e8e8e8; background: #141414; } }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin-bottom: .35rem; }
+  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
+  .stand { color: #666; font-size: .9rem; margin-top: 0; }
+  @media (prefers-color-scheme: dark) { .stand { color: #999; } }
+  li { margin-bottom: .45rem; }
+</style>
+</head>
+<body>
+<h1>Datenschutzerklärung</h1>
+<p class="stand">Audio Bridge für Android · Paket com.jwehe.audiobridge · Fassung vom 14. August 2026</p>
+<p>Diese Erklärung gilt ausdrücklich für <strong>Audio Bridge für Sonos</strong> des im Google
+Play Store angezeigten Entwicklers <strong>ITCJW</strong>. Die Produktionsfassung arbeitet
+ausschließlich im lokalen WLAN.</p>
+
+<h2>Verantwortlicher</h2>
+<p>ITCJW / IT-Consulting Julian Wehe<br>Julian Wehe<br>Wiesenweg 27<br>
+61381 Friedrichsdorf, Deutschland<br>
+E-Mail: <a href="mailto:info@healing-tech.de">info@healing-tech.de</a></p>
+
+<h2>Funktionsweise</h2>
+<p>Audio Bridge findet Sonos-Lautsprecher per mDNS im lokalen WLAN. Nach Auswahl und einer
+ausdrücklichen Android-MediaProjection-Freigabe erfasst die App nur von Android zur Aufnahme
+freigegebenes Wiedergabeaudio, kodiert es auf dem Gerät als AAC und stellt es den gewählten
+Lautsprechern direkt im lokalen Netzwerk bereit. Geschützte Inhalte, Anrufe, Mikrofon-Audio und
+Apps mit Aufnahmesperre werden nicht erfasst.</p>
+<p>Es gibt kein Audio-Bridge-Nutzerkonto, keine Anmeldung, keinen Server des Verantwortlichen,
+keine Werbung und keine Analyse-, Tracking- oder Crash-Reporting-SDKs.</p>
+
+<h2>Lokal verarbeitete Daten</h2>
+<ul>
+  <li><strong>Live-Audio:</strong> nur während einer gestarteten Sitzung, flüchtig im RAM, keine
+  Audioaufnahme und keine dauerhafte Speicherung.</li>
+  <li><strong>Lokale Netzwerkdaten:</strong> Namen, IP-Adressen und technische Kennungen gefundener
+  Sonos-Geräte zur Suche, Auswahl und Steuerung im WLAN.</li>
+  <li><strong>Sitzungszustand:</strong> gewählte Lautsprecher, Lautstärke und Wiedergabestatus
+  während der laufenden App-/Cast-Sitzung.</li>
+</ul>
+<p>Diese Daten werden nicht an den Verantwortlichen gesendet. App-Daten sind vom Android-Cloud-
+Backup und vom Geräteübertrag ausgeschlossen.</p>
+
+<h2>Netzwerkübertragung</h2>
+<p>Der lokale Sonos-Steuerungsweg und der Audiostream verwenden HTTP innerhalb des lokalen
+Netzwerks, weil die verwendeten lokalen Sonos-Schnittstellen kein HTTPS bereitstellen. Teilnehmer
+im selben Netzwerk könnten den Stream grundsätzlich mitlesen. Nutze die App deshalb nur in einem
+vertrauenswürdigen privaten WLAN.</p>
+
+<h2>Optionaler Bedienungshilfen-Dienst</h2>
+<p>Der standardmäßig deaktivierte Dienst „Audio Bridge: Lautstärketasten“ kann freiwillig aktiviert
+werden. Er verarbeitet nur die Hardware-Tastencodes „Lauter“ und „Leiser“ und nur während einer
+aktiven Übertragung. Er liest keine Bildschirminhalte, Texte oder sonstigen Eingaben, speichert
+keine Tastendrücke und sendet nichts an den Verantwortlichen oder an Server. Die App erklärt dies
+vor dem Öffnen der Android-Bedienungshilfen-Einstellungen.</p>
+
+<h2>Speicherung und Löschung</h2>
+<p>Tondaten werden nicht dauerhaft gespeichert. Verarbeitung und lokaler Stream enden beim
+Stoppen. Lokale App-Daten können über die Android-App-Info gelöscht werden; durch Deinstallation
+werden sie ebenfalls entfernt. Es gibt kein serverseitiges Audio-Bridge-Konto und keine
+serverseitigen App-Daten beim Verantwortlichen.</p>
+
+<h2>Empfänger und Rechte</h2>
+<p>Die App übermittelt die beschriebenen Daten nicht an den Verantwortlichen oder sonstige Dritte.
+Die Kommunikation erfolgt zwischen dem Android-Gerät und den gewählten Sonos-Geräten im lokalen
+Netzwerk. Fragen zum Datenschutz können an info@healing-tech.de gerichtet werden.
+Betroffenenrechte und das Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde bleiben
+unberührt. Da der Verantwortliche keine personenbezogenen App-Daten erhält, kann er keine solchen
+serverseitigen Datensätze einer Person zuordnen oder herausgeben.</p>
+
+<h2>Änderungen</h2>
+<p>Bei einer Aktivierung von Cloud-, Konto-, Analyse- oder Werbefunktionen wird diese Erklärung vor
+Veröffentlichung der betreffenden App-Version angepasst. Maßgeblich ist die öffentlich per HTTPS
+bereitgestellte Fassung.</p>
+</body>
+</html>
